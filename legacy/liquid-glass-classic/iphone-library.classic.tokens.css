@@ -1,0 +1,262 @@
+:root,
+.iphone-library-theme {
+  --iphone-lib-font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  --iphone-lib-font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+
+  --iphone-lib-color-device-frame: #101115;
+  --iphone-lib-color-device-border: rgb(236 240 248 / 0.35);
+  --iphone-lib-color-device-highlight: rgb(255 255 255 / 0.34);
+  --iphone-lib-color-device-shadow: rgb(0 0 0 / 0.3);
+  --iphone-lib-color-island-bg: rgb(5 6 9 / 0.9);
+  --iphone-lib-color-shell-radial: rgb(96 100 112 / 0.35);
+  --iphone-lib-color-shell-dark-start: rgb(20 21 25 / 1);
+  --iphone-lib-color-shell-dark-end: rgb(10 10 12 / 1);
+
+  --iphone-lib-color-screen-bg: #ffffff;
+  --iphone-lib-color-search-results-bg: #ffffff;
+  --iphone-lib-color-grid-line: #ffffff;
+  --iphone-lib-color-bottom-vignette: rgb(0 0 0 / 0.2);
+  --iphone-lib-color-edge-blur-top-strong: rgb(10 11 17 / 0.14);
+  --iphone-lib-color-edge-blur-top-soft: rgb(10 11 17 / 0.04);
+  --iphone-lib-color-edge-blur-bottom-strong: rgb(10 11 17 / 0.14);
+  --iphone-lib-color-edge-blur-bottom-soft: rgb(10 11 17 / 0.04);
+  --iphone-lib-color-header-text: rgb(255 255 255 / 0.97);
+  --iphone-lib-color-header-subtext: rgb(244 247 255 / 0.9);
+  --iphone-lib-color-tile-title: rgb(245 247 255 / 0.96);
+  --iphone-lib-color-tile-title-fade: rgb(9 10 14 / 0.8);
+  --iphone-lib-color-empty-text: rgb(234 238 248 / 0.94);
+  --iphone-lib-color-overlay-text: rgb(245 247 255 / 0.96);
+  --iphone-lib-color-detail-bg: #ffffff;
+  --iphone-lib-color-detail-title: rgb(15 21 31 / 0.98);
+  --iphone-lib-color-detail-subtitle: rgb(59 67 82 / 0.9);
+  --iphone-lib-color-detail-text: rgb(36 44 58 / 0.95);
+
+  --iphone-lib-color-scrim-top: rgb(255 255 255 / 0);
+  --iphone-lib-color-scrim-bottom: rgb(255 255 255 / 0);
+  --iphone-lib-color-backdrop: rgb(7 8 13 / 0.52);
+  --iphone-lib-color-glass-highlight: rgb(255 255 255 / 0.42);
+  --iphone-lib-color-glass-fill: rgb(255 255 255 / 0.08);
+  --iphone-lib-color-glass-fill-strong: rgb(255 255 255 / 0.09);
+  --iphone-lib-color-glass-stroke: rgb(255 255 255 / 0.08);
+  --iphone-lib-color-glass-stroke-soft: rgb(255 255 255 / 0.06);
+  --iphone-lib-color-glass-topline: rgb(255 255 255 / 0.2);
+  --iphone-lib-color-glass-bottomline: rgb(17 26 46 / 0.22);
+  --iphone-lib-color-glass-shadow: rgb(2 7 18 / 0.2);
+  --iphone-lib-color-glass-depth-shadow: rgb(8 15 34 / 0.2);
+  --iphone-lib-color-glass-inner-shadow: rgb(15 23 43 / 0.2);
+  --iphone-lib-color-glass-vignette: rgb(0 0 0 / 0.12);
+  --iphone-lib-color-glass-bottom-zone: rgb(6 12 24 / 0.08);
+  --iphone-lib-color-glass-tint-cool: rgb(152 183 255 / 0);
+  --iphone-lib-color-glass-tint-warm: rgb(255 198 139 / 0);
+  --iphone-lib-color-glass-tint-neutral: rgb(208 235 255 / 0);
+  --iphone-lib-color-glass-specular-edge: rgb(255 255 255 / 0.18);
+  --iphone-lib-color-glass-specular-glint: rgb(255 255 255 / 0.06);
+  --iphone-lib-color-glass-material-core: rgb(255 255 255 / 0);
+  --iphone-lib-color-glass-material-lowlight: rgb(255 255 255 / 0);
+
+  --iphone-lib-color-filter-btn-bg: var(--iphone-lib-color-glass-fill-strong);
+  --iphone-lib-color-filter-btn-border: var(--iphone-lib-color-glass-stroke);
+  --iphone-lib-color-filter-btn-text: rgb(247 250 255 / 0.94);
+
+  --iphone-lib-color-nav-bg: var(--iphone-lib-color-glass-fill-strong);
+  --iphone-lib-color-nav-border: var(--iphone-lib-color-glass-stroke);
+  --iphone-lib-color-nav-text: rgb(237 241 250 / 0.86);
+  --iphone-lib-color-nav-active-bg: rgb(0 0 0 / 0.25);
+  --iphone-lib-color-nav-active-text: rgb(255 255 255 / 0.94);
+  --iphone-lib-color-nav-edge-top-strong: rgb(255 255 255 / 0.5);
+  --iphone-lib-color-nav-edge-top-soft: rgb(255 255 255 / 0.16);
+  --iphone-lib-color-nav-edge-hairline: rgb(255 255 255 / 0.11);
+  --iphone-lib-color-nav-edge-bottom-counter: rgb(3 8 20 / 0.12);
+
+  --iphone-lib-color-dock-bubble-border: var(--iphone-lib-color-glass-stroke);
+
+  --iphone-lib-color-fab-bg: rgb(45 161 86 / 0.55);
+  --iphone-lib-color-fab-highlight: rgb(255 255 255 / 0.38);
+  --iphone-lib-color-fab-icon: rgb(240 255 244 / 0.94);
+  --iphone-lib-color-fab-border: rgb(198 235 205 / 0.56);
+  --iphone-lib-color-fab-glow: rgb(53 180 99 / 0.26);
+  --iphone-lib-color-fab-tint-core: rgb(182 244 199 / 0.18);
+
+  --iphone-lib-color-search-bg: rgb(172 181 205 / 0.14);
+  --iphone-lib-color-search-border: var(--iphone-lib-color-glass-stroke);
+  --iphone-lib-color-search-text: rgb(20 25 40 / 0.95);
+  --iphone-lib-color-search-placeholder: rgb(78 87 108 / 0.95);
+
+  --iphone-lib-color-sheet-bg: rgb(178 188 211 / 0.14);
+  --iphone-lib-color-sheet-border: var(--iphone-lib-color-glass-stroke);
+  --iphone-lib-color-sheet-heading: rgb(17 24 40 / 0.98);
+  --iphone-lib-color-sheet-text: rgb(46 54 73 / 0.98);
+  --iphone-lib-color-sheet-handle: rgb(76 86 109 / 0.5);
+
+  --iphone-lib-color-chip-bg: rgb(243 247 255 / 0.78);
+  --iphone-lib-color-chip-border: rgb(255 255 255 / 0.74);
+  --iphone-lib-color-chip-text: rgb(32 40 61 / 0.98);
+  --iphone-lib-color-chip-active-bg: rgb(62 120 255 / 0.88);
+  --iphone-lib-color-chip-active-text: rgb(246 250 255 / 1);
+
+  --iphone-lib-text-title-size: 2.24rem;
+  --iphone-lib-text-title-weight: 700;
+  --iphone-lib-text-subtitle-size: 1rem;
+  --iphone-lib-text-subtitle-weight: 500;
+  --iphone-lib-text-tile-size: 0.74rem;
+  --iphone-lib-text-tile-weight: 500;
+  --iphone-lib-text-btn-size: 0.95rem;
+  --iphone-lib-text-btn-weight: 600;
+  --iphone-lib-text-nav-size: 0.92rem;
+  --iphone-lib-text-nav-weight: 600;
+  --iphone-lib-text-chip-size: 0.9rem;
+  --iphone-lib-text-chip-weight: 500;
+  --iphone-lib-text-section-size: 1.45rem;
+  --iphone-lib-text-section-body-size: 1rem;
+
+  --iphone-lib-space-shell-padding: 0.95rem;
+  --iphone-lib-space-screen-inline: 0.42rem;
+
+  --iphone-lib-space-header-top: 0.92rem;
+  --iphone-lib-space-header-shift-y: 0rem;
+  --iphone-lib-space-system-top-reserve: 1.8rem;
+  --iphone-lib-space-header-bottom: 0.8rem;
+  --iphone-lib-space-header-inline: 0.84rem;
+  --iphone-lib-space-header-gap: 0.64rem;
+  --iphone-lib-space-header-action-gap: 0.44rem;
+  --iphone-lib-space-subtitle-top: 0.22rem;
+
+  --iphone-lib-space-grid-gap: 1px;
+  --iphone-lib-space-grid-bottom: 0.52rem;
+  --iphone-lib-space-tile-title-inline: 0.34rem;
+  --iphone-lib-space-tile-title-bottom: 0.28rem;
+
+  --iphone-lib-space-dock-inline: 0.72rem;
+  --iphone-lib-space-dock-bottom: 0.46rem;
+  --iphone-lib-space-dock-gap: 0.54rem;
+  --iphone-lib-space-nav-padding: 0.25rem;
+  --iphone-lib-space-nav-item-y: 0.53rem;
+  --iphone-lib-space-nav-item-x: 0.34rem;
+
+  --iphone-lib-space-fab-size: 2.88rem;
+
+  --iphone-lib-space-search-inline: 0.72rem;
+  --iphone-lib-space-search-bottom: 4.92rem;
+  --iphone-lib-space-search-padding-y: 0.54rem;
+  --iphone-lib-space-search-padding-x: 0.62rem;
+  --iphone-lib-space-search-input-y: 0.56rem;
+  --iphone-lib-space-search-input-x: 0.72rem;
+
+  --iphone-lib-space-sheet-padding-inline: 0.95rem;
+  --iphone-lib-space-sheet-padding-top: 0.62rem;
+  --iphone-lib-space-sheet-padding-bottom: 1.1rem;
+  --iphone-lib-space-sheet-tag-gap: 0.52rem;
+  --iphone-lib-space-sheet-handle-bottom: 0.62rem;
+  --iphone-lib-space-search-sheet-dock-gap: 0.88rem;
+  --iphone-lib-space-chip-y: 0.52rem;
+  --iphone-lib-space-chip-x: 0.86rem;
+  --iphone-lib-space-detail-inline: 0.84rem;
+  --iphone-lib-space-detail-topbar-top: 0.42rem;
+  --iphone-lib-space-detail-topbar-bottom: 0.62rem;
+  --iphone-lib-space-detail-content-gap: 0.78rem;
+  --iphone-lib-space-detail-slider-gap: 0.56rem;
+  --iphone-lib-space-detail-text-gap: 0.52rem;
+  --iphone-lib-space-detail-bottom: 1.2rem;
+  --iphone-lib-space-detail-toast-bottom: 1.1rem;
+
+  --iphone-lib-radius-device: 3.25rem;
+  --iphone-lib-radius-screen: 2.92rem;
+  --iphone-lib-radius-island: 999px;
+  --iphone-lib-radius-nav: 2.02rem;
+  --iphone-lib-radius-nav-item: 1.54rem;
+  --iphone-lib-radius-fab: 999px;
+  --iphone-lib-radius-sheet: 1.82rem;
+  --iphone-lib-radius-chip: 999px;
+  --iphone-lib-radius-search: 1.82rem;
+  --iphone-lib-radius-filter-btn: 999px;
+  --iphone-lib-radius-detail-slider: 1.3rem;
+
+  --iphone-lib-shadow-device: 0 42px 76px rgb(0 0 0 / 0.46);
+  --iphone-lib-shadow-screen: inset 0 0 0 1px rgb(255 255 255 / 0.1);
+  --iphone-lib-shadow-filter-btn: 0 4px 10px rgb(8 10 16 / 0.16);
+  --iphone-lib-shadow-dock: 0 14px 32px rgb(2 5 14 / 0.3);
+  --iphone-lib-shadow-nav-active: 0 3px 12px rgb(3 7 20 / 0.14);
+  --iphone-lib-shadow-fab: 0 10px 24px rgb(14 88 35 / 0.24);
+  --iphone-lib-shadow-fab-glow: 0 0 20px var(--iphone-lib-color-fab-glow);
+  --iphone-lib-shadow-sheet: 0 -12px 24px rgb(7 9 16 / 0.2);
+  --iphone-lib-shadow-search: 0 10px 20px rgb(10 13 22 / 0.2);
+  --iphone-lib-shadow-tile-title: 0 1px 7px rgb(0 0 0 / 0.5);
+  --iphone-lib-shadow-nav-text: 0 1px 1px rgb(0 0 0 / 0.16);
+  --iphone-lib-shadow-nav-active-inset: inset 0 0 0 1px var(--iphone-lib-color-glass-stroke), inset 0 1px 0 var(--iphone-lib-color-glass-highlight), inset 0 -1px 0 var(--iphone-lib-color-glass-bottomline);
+  --iphone-lib-shadow-glass-ambient: 0 6px 6px rgb(0 0 0 / 0.2);
+  --iphone-lib-shadow-glass-depth: 0 0 20px rgb(0 0 0 / 0.1);
+  --iphone-lib-shadow-glass-inset: inset 0 0 0 1px var(--iphone-lib-color-glass-stroke-soft), inset 0 1px 0 var(--iphone-lib-color-glass-topline), inset 0 -1px 0 var(--iphone-lib-color-glass-bottomline);
+  --iphone-lib-shadow-glass-inner: inset 0 -10px 25px rgb(0 0 0 / 0.15);
+  --iphone-lib-shadow-nav-edge: inset 0 0 0 1px var(--iphone-lib-color-nav-edge-hairline), inset 0 1px 0 var(--iphone-lib-color-nav-edge-top-soft), inset 0 -1px 0 var(--iphone-lib-color-nav-edge-bottom-counter);
+
+  --iphone-lib-blur-filter-btn: 4px;
+  --iphone-lib-blur-dock: 4px;
+  --iphone-lib-blur-sheet: 4px;
+  --iphone-lib-blur-search: 4px;
+  --iphone-lib-blur-glass: 4px;
+  --iphone-lib-blur-edge: 5px;
+  --iphone-lib-saturation-glass: 120%;
+  --iphone-lib-contrast-glass: 100%;
+  --iphone-lib-brightness-glass: 115%;
+  --iphone-lib-mobile-caustic-opacity: 0.58;
+  --iphone-lib-mobile-caustic-contrast: 112%;
+  --iphone-lib-mobile-specular-intensity: 0.78;
+  --iphone-lib-mobile-specular-shift-duration: 16s;
+  --iphone-lib-mobile-tint-cool: rgb(165 207 255 / 0.24);
+  --iphone-lib-mobile-tint-warm: rgb(255 218 167 / 0.2);
+  --iphone-lib-material-map-width: 320;
+  --iphone-lib-material-map-height: 120;
+  --iphone-lib-material-edge-inset: 0.16;
+  --iphone-lib-material-edge-softness: 0.14;
+  --iphone-lib-material-edge-intensity: 56;
+  --iphone-lib-material-displacement-scale: 50;
+
+  --iphone-lib-motion-sheet-stiffness: 350;
+  --iphone-lib-motion-sheet-damping: 34;
+  --iphone-lib-motion-sheet-mass: 0.86;
+  --iphone-lib-motion-overlay-duration: 0.2;
+  --iphone-lib-motion-search-stiffness: 380;
+  --iphone-lib-motion-search-damping: 36;
+  --iphone-lib-motion-search-mass: 0.82;
+
+  --iphone-lib-layout-device-width: 23.65rem;
+  --iphone-lib-layout-device-max-height: 51.2rem;
+  --iphone-lib-layout-screen-max-width: 24rem;
+  --iphone-lib-layout-screen-max-height: 100dvh;
+  --iphone-lib-layout-header-min-height: 8.4rem;
+  --iphone-lib-layout-dock-height: 3.46rem;
+  --iphone-lib-layout-tile-ratio: 1 / 1;
+  --iphone-lib-layout-tile-title-fade-height: 35%;
+
+  --iphone-lib-layout-island-top: 0.56rem;
+  --iphone-lib-layout-island-width: 7.7rem;
+  --iphone-lib-layout-island-height: 2rem;
+  --iphone-lib-layout-filter-icon-size: 2.16rem;
+  --iphone-lib-layout-sheet-handle-width: 2.6rem;
+  --iphone-lib-layout-sheet-handle-height: 0.33rem;
+  --iphone-lib-layout-sheet-close-size: 2rem;
+  --iphone-lib-layout-sheet-width: 15.8rem;
+  --iphone-lib-space-sheet-anchor-gap: 0.56rem;
+  --iphone-lib-layout-detail-topbar-button-size: 2.16rem;
+  --iphone-lib-layout-detail-slider-ratio: 3 / 4;
+  --iphone-lib-layout-edge-blur-top-height: 2.8rem;
+  --iphone-lib-layout-edge-blur-bottom-height: 2.8rem;
+  --iphone-lib-layout-glass-specular-size: 42%;
+  --iphone-lib-layout-glass-specular-height: 48%;
+  --iphone-lib-layout-glass-vignette-stop: 78%;
+  --iphone-lib-layout-glass-specular-origin-x: 22%;
+  --iphone-lib-layout-glass-specular-origin-y: 7%;
+  --iphone-lib-layout-glass-topline-fade-stop: 56%;
+  --iphone-lib-layout-glass-bottom-zone-start: 66%;
+  --iphone-lib-layout-nav-edge-top-stop: 18%;
+  --iphone-lib-layout-nav-edge-fade-stop: 45%;
+  --iphone-lib-opacity-glass-specular: 1;
+  --iphone-lib-opacity-glass-tint-layer: 0.56;
+  --iphone-lib-opacity-nav-edge-highlight: 0.35;
+
+  --iphone-lib-safe-top: env(safe-area-inset-top, 0px);
+  --iphone-lib-safe-right: env(safe-area-inset-right, 0px);
+  --iphone-lib-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --iphone-lib-safe-left: env(safe-area-inset-left, 0px);
+  --iphone-lib-keyboard-offset: 0px;
+}
